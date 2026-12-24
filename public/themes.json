@@ -1,0 +1,8 @@
+{
+ "brasa":{"key":"#FF9D5C","ramp":["#3a1d1a","#8c2b1f","#c8452a","#e8742f","#f2a93b","#c9d65a","#7fd6c2","#d6fbff"]},
+ "lima":{"key":"#C4EF66","ramp":["#23391f","#3f7a2c","#8aa332","#e0b13a","#e8663a","#c23b6b","#5f86e8","#bfe9ff"]},
+ "azul":{"key":"#7DB8FF","ramp":["#182a45","#1f4fa3","#2b8fd0","#3cc7b4","#a8dc5e","#f3c647","#f57f3a","#ffe9c9"]},
+ "verde":{"key":"#3FDDB4","ramp":["#14362f","#0c6b58","#19a886","#6fcf6a","#d8d34c","#f59a3b","#e5527a","#ffd9e6"]},
+ "oro":{"key":"#FFC53D","ramp":["#3b2b12","#7a4a14","#c2691c","#f0a01f","#f4dc62","#8fd8a0","#3f9fe0","#d9f3ff"]},
+ "rosa":{"key":"#FF9CC6","ramp":["#3d1a2c","#8a2451","#cf3f6d","#f2724f","#f8b24a","#cfe06a","#5fcbd0","#e6fbff"]}
+}

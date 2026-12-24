@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#1c1c1c">
+<title>Tu cuatrimestre en calor</title>
+<meta property="og:title" content="Tu cuatrimestre en calor">
+<meta property="og:description" content="Ábrelo con el móvil.">
+<link rel="icon" href="art/mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="Historia">
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div id="pages" aria-live="polite"></div>
+  <header id="top">
+    <button id="back" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 4 7 12l8 8"/></svg></button>
+    <span id="mark" aria-hidden="true"></span>
+    <button id="sound" aria-label="Activar música" aria-pressed="false" hidden><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="waves" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg></button>
+  </header>
+  <footer id="bottom">
+    <i id="timer" aria-hidden="true"></i>
+    <button id="next" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M12 4v16M5 13l7 7 7-7"/></svg></button>
+  </footer>
+</main>
+<noscript>Esta historia necesita JavaScript.</noscript>
+<script type="module" src="engine.js"></script>
+</body>
+</html>
